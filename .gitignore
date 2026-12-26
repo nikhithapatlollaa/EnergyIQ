@@ -1,0 +1,42 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.log
+
+# React and Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-secret.properties
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+
+# Unused frontend
+/frontend/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+!**/.mvn/wrapper/maven-wrapper.jar
